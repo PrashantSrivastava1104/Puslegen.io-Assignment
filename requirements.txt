@@ -1,0 +1,8 @@
+streamlit
+trafilatura
+google-generativeai
+python-dotenv
+pydantic
+beautifulsoup4
+requests
+cloudscraper
